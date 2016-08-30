@@ -13,6 +13,8 @@ We settled on the idea of a petting zoo. Each individual can add their own creat
 
 There's no limit or guidelines on how to approach this. People are free to collaborate, submit creatures as teams or as individuals.
 
+And by the way, EGCC stands for *Experimental Godot Containment Center*
+
 -----
 
 ### Rationale
