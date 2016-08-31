@@ -50,6 +50,15 @@ If it so happens that, following such an event, the group splits in two, with so
 
 -----
 
+### How to participate
+
+- FORK the main repo
+- Add your scene in "/scenes". Your scene should follow a certain number of easy conditions, read the read.me in "/scenes" to learn about them
+- Add your creature
+- Send a PR request
+
+-------
+
 ### Get in Touch
 
 The idea was initiated over at the [Unofficial Godot Discord Server](https://discord.gg/ESHNyew), and it's also likely the place we will have discussions over most frequently, come over and say hi!
